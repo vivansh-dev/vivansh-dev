@@ -141,18 +141,22 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 
 ## 📊 GitHub Stats
 
-<br/>
-
-![](https://github-readme-stats.vercel.app/api?username=vivansh-dev&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=vivansh-dev&theme=chartreuse-dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
-
----
-
 <div align="center">
 
+<a href="https://github.com/vivansh-dev">
+  <img height="165" alt="GitHub profile statistics" src="https://github-readme-stats.vercel.app/api?username=vivansh-dev&show_icons=true&rank_icon=github&theme=chartreuse-dark&hide_border=true&include_all_commits=true" />
+</a>
+<a href="https://github.com/vivansh-dev">
+  <img height="165" alt="GitHub contribution streak" src="https://nirzak-streak-stats.vercel.app/?user=vivansh-dev&theme=chartreuse-dark&hide_border=true" />
+</a>
+
+<br/>
+
+<a href="https://github.com/vivansh-dev">
+  <img height="165" alt="Most-used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=true&layout=compact&langs_count=6" />
+</a>
+
+</div>
 ## 📈 Contribution Graph
 
 <br/>
