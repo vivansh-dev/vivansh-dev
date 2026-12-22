@@ -165,20 +165,19 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 
 ## 🐍 Contribution Snake
 
-<br/>
+<div align="center">
+
+[![Snake workflow status](https://github.com/vivansh-dev/vivansh-dev/actions/workflows/snake.yml/badge.svg?branch=main)](https://github.com/vivansh-dev/vivansh-dev/actions/workflows/snake.yml)
+
+Regenerated daily and on pushes to `main`.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
-
----
-
-<div align="center">
-
 ## 🌐 Let's Connect!
 
 <br/>
