@@ -144,7 +144,7 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 <div align="center">
 
 <a href="https://github.com/vivansh-dev">
-  <img height="180" alt="GitHub profile statistics for public repositories" src="https://github-readme-stats.vercel.app/api?username=vivansh-dev&show_icons=true&rank_icon=github&theme=chartreuse-dark&hide_border=true&include_all_commits=true" />
+  <img height="180" alt="GitHub profile statistics for public repositories" src="https://github-readme-stats.vercel.app/api?username=vivansh-dev&show_icons=true&rank_icon=github&theme=chartreuse-dark&hide_border=true" />
 </a>
 <a href="https://github.com/vivansh-dev">
   <img height="180" alt="Most-used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=true&layout=compact&langs_count=6" />
