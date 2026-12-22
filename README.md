@@ -139,23 +139,18 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 
 <div align="center">
 
-## 📊 GitHub Stats
+## 📊 Public GitHub Stats
 
 <div align="center">
 
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvivansh-dev&query=%24.public_repos&label=Public%20repos&color=0f4c3a&style=for-the-badge&cacheSeconds=1800)](https://github.com/vivansh-dev?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/vivansh-dev?label=Followers&color=0f4c3a&style=for-the-badge)](https://github.com/vivansh-dev?tab=followers)
+
 <a href="https://github.com/vivansh-dev">
-  <img height="180" alt="GitHub profile statistics for public repositories" src="https://github-readme-stats.vercel.app/api?username=vivansh-dev&show_icons=true&rank_icon=github&theme=chartreuse-dark&hide_border=true&cache_seconds=1800" />
-</a>
-<a href="https://github.com/vivansh-dev">
-  <img height="180" alt="Most-used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=true&cache_seconds=1800&layout=compact&langs_count=6" />
+  <img height="180" alt="Most-used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=true&cache_seconds=1800&layout=compact&langs_count=6" />
 </a>
 
 </div>
-
----
-
-<div align="center">
-  
 ## 📈 Contribution Graph
 
 <br/>
