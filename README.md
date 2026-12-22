@@ -144,10 +144,10 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 <div align="center">
 
 <a href="https://github.com/vivansh-dev">
-  <img height="180" alt="GitHub profile statistics for public repositories" src="https://github-readme-stats.vercel.app/api?username=vivansh-dev&show_icons=true&rank_icon=github&theme=chartreuse-dark&hide_border=true" />
+  <img height="180" alt="GitHub profile statistics for public repositories" src="https://github-readme-stats.vercel.app/api?username=vivansh-dev&show_icons=true&rank_icon=github&theme=chartreuse-dark&hide_border=true&cache_seconds=1800" />
 </a>
 <a href="https://github.com/vivansh-dev">
-  <img height="180" alt="Most-used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=true&layout=compact&langs_count=6" />
+  <img height="180" alt="Most-used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivansh-dev&theme=chartreuse-dark&hide_border=true&cache_seconds=1800&layout=compact&langs_count=6" />
 </a>
 
 </div>
@@ -161,6 +161,8 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 <br/>
 
 <img src="https://ghchart.rshah.org/00e6a8/vivansh-dev" alt="Vivansh's GitHub contribution graph" />
+
+<sub>This chart reflects contributions visible on the public GitHub profile.</sub>
 
 </div>
 
