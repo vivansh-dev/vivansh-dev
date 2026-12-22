@@ -157,7 +157,7 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vivansh-dev&bg_color=0a0a0a&color=00e6a8&line=0f4c3a&point=b6ffe0&area=true&area_color=0f4c3a&hide_border=true&radius=8" />
+<img src="https://ghchart.rshah.org/00e6a8/vivansh-dev" alt="Vivansh's GitHub contribution graph" />
 
 </div>
 
@@ -172,7 +172,7 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/vivansh-dev/vivansh-dev/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
