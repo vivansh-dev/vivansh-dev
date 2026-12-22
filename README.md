@@ -151,6 +151,11 @@ Selected an optimal cloud service model, applied IAM/RBAC for role-based access,
 </a>
 
 </div>
+
+---
+
+<div align="center">
+  
 ## 📈 Contribution Graph
 
 <br/>
@@ -178,6 +183,11 @@ Regenerated daily and on pushes to `main`.
 </picture>
 
 </div>
+
+---
+
+<div align="center">
+  
 ## 🌐 Let's Connect!
 
 <br/>
